@@ -1,0 +1,1 @@
+This project demonstrates Greedy Algorithms (Coin Change and Memory Allocation) as part of academic submission.
